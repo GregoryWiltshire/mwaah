@@ -1,5 +1,5 @@
 git+https://github.com/apache/airflow-client-python@2.2.0#egg=apache-airflow-client
-botocore>=1.20.0 #introduction of mwaa client
+botocore>=1.43.51 #introduction of mwaa client
 boto3
 requests[socks]
 pysocks
